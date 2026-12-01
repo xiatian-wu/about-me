@@ -16,29 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/research/";
           },
-        },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/about-me/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/about-me/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "projects-covid-19-amp-travel-behavior",
-          title: 'COVID-19 &amp;amp; Travel Behavior',
+        },{id: "projects-covid-19-amp-travel-behavior",
+          title: 'COVID-19 &amp; Travel Behavior',
           description: "Investigating pandemic-driven shifts in work arrangements, vehicle ownership, and daily travel patterns.",
           section: "Projects",handler: () => {
               window.location.href = "/about-me/projects/covid-travel/";
             },},{id: "projects-ev-adoption-amp-consumer-behavior",
-          title: 'EV Adoption &amp;amp; Consumer Behavior',
+          title: 'EV Adoption &amp; Consumer Behavior',
           description: "Understanding consumer perceptions, knowledge, and willingness-to-pay for electric and alternative fuel vehicles.",
           section: "Projects",handler: () => {
               window.location.href = "/about-me/projects/ev-adoption/";
@@ -48,25 +32,15 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/about-me/projects/recycled-plastic/";
             },},{id: "projects-ride-hailing-amp-mobility",
-          title: 'Ride-hailing &amp;amp; Mobility',
+          title: 'Ride-hailing &amp; Mobility',
           description: "Examining travel patterns, multimodality, and the broader mobility impacts of ride-hailing services.",
           section: "Projects",handler: () => {
               window.location.href = "/about-me/projects/ridehailing/";
             },},{id: "projects-llm-synthetic-data-amp-ai-in-survey-research",
-          title: 'LLM Synthetic Data &amp;amp; AI in Survey Research',
+          title: 'LLM Synthetic Data &amp; AI in Survey Research',
           description: "Testing whether LLM-generated synthetic data can serve as credible evidence for public decisions, and detecting bots and AI-generated responses in online surveys.",
           section: "Projects",handler: () => {
               window.location.href = "/about-me/projects/synthetic-data-ai/";
-            },},{id: "teachings-data-science-fundamentals",
-          title: 'Data Science Fundamentals',
-          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/about-me/teachings/data-science-fundamentals/";
-            },},{id: "teachings-introduction-to-machine-learning",
-          title: 'Introduction to Machine Learning',
-          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/about-me/teachings/introduction-to-machine-learning/";
             },},{
         id: 'social-cv',
         title: 'CV',
