@@ -1,6 +1,6 @@
 cv:
   name: Xiatian Iogansen
-  label: Postdoctoral Researcher
+  label: Postdoctoral Associate
   email: xiatian.iogansen@gwu.edu
   location: Washington, DC
 
@@ -10,34 +10,36 @@ cv:
 
   sections:
     Experience:
-      - company: The George Washington University & National Institute of Standards and Technology (NIST)
+      - company: Department of Engineering Management and Systems Engineering, The George Washington University; Applied Economics Office, Engineering Laboratory, National Institute of Standards and Technology (NIST)
         position: Postdoctoral Associate
         location: Washington, DC / Gaithersburg, MD
         start_date: 2025
         end_date: Present
         highlights:
-          - Analyzed national survey data to examine U.S. consumer perceptions, knowledge, and adoption patterns of battery electric vehicles
-          - Led design and implementation of a stated preference survey to quantify consumer perceptions and willingness-to-pay for used vehicles and battery health information
+          - Contributed to three proposals funded by NIST's Measurement Science and Engineering (MSE) grants and serve as key personnel on all three awards. Lead four research projects end-to-end.
+          - Designed and fielded two discrete choice experiments to inform federal measurement standards and consumer information policy. The first, on used electric vehicle adoption, produced the first willingness-to-pay estimates for battery-health attributes and pointed to public standards and better data access. The second, on recycled plastic content (ongoing), shows substantial heterogeneity in consumer valuations, with implications for product labeling policy.
+          - Run evaluation pipelines across multiple large language models (LLMs) to test whether LLM-generated synthetic data can serve as credible evidence for public decisions, and develop methods to detect bots and AI-generated responses in online surveys (ongoing).
 
-      - company: Institute of Transportation Studies, University of California, Davis
-        position: Researcher
+      - company: Institute of Transportation Studies (ITS), University of California, Davis
+        position: Graduate Student Researcher
         location: Davis, CA
         start_date: 2020
         end_date: 2024
         highlights:
-          - Designed and launched surveys studying pandemic impacts on vehicle ownership, zero-emission vehicle adoption among ridehailing drivers, and car dependence in the Los Angeles region
-          - Published peer-reviewed journal papers and crafted reports/policy briefs for agencies and stakeholders
-          - Presented research findings at domestic and international conferences
+          - Supported the California Air Resources Board (CARB) and California Public Utilities Commission (CPUC) in implementing the Clean Miles Standard regulations (SB 1014) by helping design and analyze the first probability-based sample of California ridehailing drivers, recruited with Uber and Lyft, in surveys fielded before and during the first year of implementation.
+          - Helped design and launch large-scale surveys on (1) the short- and long-term impacts of the COVID-19 pandemic on vehicle ownership and activity-travel patterns and (2) traveler segments and strategies to reduce car dependence in the Los Angeles region (with BMW Group).
+          - Authored more than ten peer-reviewed journal articles on electric vehicle adoption, ridehailing, and travel behavior, along with reports and policy briefs for state agencies. Presented at more than 15 academic and professional events.
 
-      - company: Public Transportation Division, WA State Department of Transportation
+      - company: Public Transportation Division, Washington State Department of Transportation
         position: Data Analyst
         location: Olympia, WA
         start_date: 2017
         end_date: 2019
         highlights:
-          - Conducted demand response service analysis, mapping underserved areas and population
-          - Led statewide accessibility analysis using ArcGIS and Sugar Access software
-          - Visualized findings using Tableau dashboard to inform policy decisions
+          - Evaluated the implementation of Washington's Commute Trip Reduction program, one of the nation's longest-running employer-based travel demand management programs, using survey data from 360 worksites. Findings supported worksite-tailored program design and led to an invitation to present the program's implications for congestion management in Chinese cities at Tongji University, Shanghai.
+          - Modeled statewide accessibility to jobs, schools, and medical facilities with ArcGIS and Sugar Access using U.S. Census, LODES, and HERE network data. Findings informed the Washington State Human Services Transportation Plan.
+          - Analyzed five years of statewide transit ridership, VMT, mode share, expenditure, and farebox recovery, and mapped service gaps affecting vulnerable populations. Co-hosted a community engagement workshop with about 50 participants on residents' barriers to using transportation services.
+          - Piloted Tableau and presented a dashboard to agency leadership, which led to wider adoption across WSDOT.
 
     Education:
       - institution: University of California, Davis
@@ -46,13 +48,17 @@ cv:
         location: Davis, CA
         start_date: 2019
         end_date: 2024
+        highlights:
+          - "Dissertation: *Investigating heterogeneity in private vehicle ownership, preferences towards alternative fuel vehicles, and adoption of shared mobility options* (Advisor: Dr. [Giovanni Circella](https://its.ucdavis.edu/people/giovanni-circella); Committee: Dr. [David Bunch](https://gsm.ucdavis.edu/faculty/david-s-bunch), Dr. [Alan Jenn](https://its.ucdavis.edu/people/alan-jenn))"
 
       - institution: University of Washington
         area: Transportation Engineering
-        studyType: M.Sc.
+        studyType: M.S.
         location: Seattle, WA
         start_date: 2017
         end_date: 2019
+        highlights:
+          - "Thesis: *The evolution, usage, trip patterns, and VMT effect of ridesourcing services* (Advisor: Dr. [Don MacKenzie](https://www.ce.washington.edu/facultyfinder/don-mackenzie))"
 
       - institution: University of Washington
         area: Urban Planning
@@ -60,6 +66,8 @@ cv:
         location: Seattle, WA
         start_date: 2016
         end_date: 2018
+        highlights:
+          - "Thesis: *The effects of the Commute Trip Reduction Program on employee non-SOV travel frequency* (Advisor: Dr. [Qing Shen](https://urbdp.be.uw.edu/people/qing-shen/))"
 
       - institution: Zhejiang University of Science and Technology
         area: Urban Planning

@@ -4,7 +4,7 @@ title: About
 permalink: /
 nav: false
 subtitle: >
-  Postdoctoral Researcher at the <a href="https://www.gwu.edu/" target="_blank">George Washington University (GWU)</a> and the <a href="https://www.nist.gov" target="_blank">National Institute of Standards and Technology (NIST)</a>.
+  Postdoctoral Associate at the <a href="https://www.gwu.edu/" target="_blank">George Washington University (GWU)</a> and the <a href="https://www.nist.gov" target="_blank">National Institute of Standards and Technology (NIST)</a>.
 
 profile:
   align: right
@@ -19,9 +19,9 @@ social: true
 
 ## About
 
-My research focuses on consumer preferences, market demand, and behavioral impacts of emerging transportation services. I apply an interdisciplinary approach to research, with experience in advanced discrete choice modeling and conjoint analysis.
+My research focuses on consumer preferences, market demand, and behavioral impacts of emerging transportation services. I apply an interdisciplinary approach to research, with experience in advanced discrete choice modeling and conjoint analysis. My current work also tests whether LLM-generated synthetic data can serve as credible evidence for public decisions.
 
-**Research interests:** new vehicle technologies, travel behavior, data science
+**Research interests:** new vehicle technologies, travel behavior, data science, LLM-generated synthetic survey data
 
 ---
 

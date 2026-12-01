@@ -13,14 +13,14 @@ nodes:
   - id: ridehailing
     type: project
     label: "Ride-hailing & Mobility"
-    years: "2019–2025"
+    years: "2018–present"
     url: "/about-me/projects/ridehailing/"
-    description: "Examining travel patterns, multimodality, and the broader mobility impacts of ride-hailing services."
+    description: "Examining travel patterns, multimodality, electrification, and the broader mobility impacts of ride-hailing services."
 
   - id: covid-travel
     type: project
     label: "COVID-19 & Travel Behavior"
-    years: "2020–2025"
+    years: "2020–present"
     url: "/about-me/projects/covid-travel/"
     description: "Investigating pandemic-driven shifts in work arrangements, vehicle ownership, and daily travel patterns."
 
@@ -31,7 +31,14 @@ nodes:
     url: "/about-me/projects/recycled-plastic/"
     description: "Applying discrete choice experiments to understand consumer willingness-to-pay for recycled plastic products."
 
-  # Published papers
+  - id: synthetic-data-ai
+    type: project
+    label: "LLM Synthetic Data & AI in Survey Research"
+    years: "2025–present"
+    url: "/about-me/projects/synthetic-data-ai/"
+    description: "Testing whether LLM-generated synthetic data can serve as credible evidence for public decisions, and detecting bots and AI-generated responses in online surveys."
+
+  # ---------- EV adoption ----------
   - id: iogansen2026bev
     type: paper
     status: published
@@ -48,6 +55,75 @@ nodes:
     venue: "Transportation Research Part A"
     url: "https://doi.org/10.1016/j.tra.2022.10.012"
 
+  - id: iogansen2026usedbev
+    type: paper
+    status: under-review
+    label: "Consumer Valuation of Battery Health Attributes in Used Battery Electric Vehicle Markets: A Discrete Choice Experiment"
+    year: 2026
+    venue: "Transportation Research Part D"
+    url: ""
+    draft: ""
+
+  - id: hoda2026usedvehicle
+    type: paper
+    status: under-review
+    label: "Consumer Preferences in the Used Vehicle Market: Willingness to Pay for Powertrain Type, Driving Range, Vehicle Condition, and Operating Cost"
+    year: 2026
+    venue: "Transportation Research Part D"
+    url: ""
+    draft: ""
+
+  - id: tang2026evrange
+    type: paper
+    status: under-review
+    label: "Knowledge, Perception, and Behavior: Understanding Consumer Accuracy in Electric Vehicle Range Estimation"
+    year: 2026
+    venue: "Transportation Research Record"
+    url: ""
+    draft: ""
+
+  # ---------- Ride-hailing (incl. electrification of ride-hailing fleets) ----------
+  - id: iogansen2026tncev
+    type: paper
+    status: published
+    label: "Motivations and Barriers to Electrifying Ridehailing Services: Evidence from California TNC Drivers"
+    year: 2026
+    venue: "Transportation Research Part D"
+    url: "https://doi.org/10.1016/j.trd.2026.105247"
+
+  - id: giller2026cstp
+    type: paper
+    status: published
+    label: "Ridehailing Drivers' Perceptions and Adoption of Electric Vehicles: Insights from a Stratified Random Sample Survey"
+    year: 2026
+    venue: "Case Studies on Transport Policy"
+    url: "https://doi.org/10.1016/j.cstp.2026.101775"
+
+  - id: giller2026trpro
+    type: paper
+    status: published
+    label: "A Stratified Random Sample Survey of Ridehailing Drivers' Perspectives on Vehicle Electrification"
+    year: 2026
+    venue: "Transportation Research Procedia"
+    url: "https://doi.org/10.1016/j.trpro.2026.04.210"
+
+  - id: giller2026interest
+    type: paper
+    status: under-review
+    label: "Modeling Ride-hailing Drivers' Interest in Electrifying Their Next Vehicle"
+    year: 2026
+    venue: "Transportation Research Part D"
+    url: ""
+    draft: ""
+
+  - id: loa2025ridehailing
+    type: paper
+    status: published
+    label: "Not All Ride-hailing Trips Are Created Equal"
+    year: 2026
+    venue: "Transportation"
+    url: "https://doi.org/10.1007/s11116-024-10566-6"
+
   - id: compostella2025pooled
     type: paper
     status: published
@@ -56,20 +132,12 @@ nodes:
     venue: "Transportation Research Part A"
     url: "https://doi.org/10.1016/j.tra.2025.104626"
 
-  - id: loa2025ridehailing
-    type: paper
-    status: published
-    label: "Are All Ride-hailing Trips Created Equal?"
-    year: 2025
-    venue: "Transportation"
-    url: "https://doi.org/10.1007/s11116-024-10566-6"
-
   - id: iogansen2024ridehailing
     type: paper
     status: published
     label: "Ridehailing Use, Travel Patterns and Multimodality: A Latent-class Cluster Analysis"
-    year: 2024
-    venue: "Travel Behavior and Society"
+    year: 2025
+    venue: "Travel Behaviour and Society"
     url: "https://doi.org/10.1016/j.tbs.2024.100855"
 
   - id: iogansen2022evolution
@@ -87,6 +155,31 @@ nodes:
     year: 2021
     venue: "Transportation Research Part D"
     url: "https://doi.org/10.1016/j.trd.2021.102816"
+
+  # ---------- COVID-19 & travel behavior ----------
+  - id: iogansen2026vehicletransaction
+    type: paper
+    status: published
+    label: "Household Vehicle Transactions During and After the Pandemic: A Panel Data Analysis"
+    year: 2026
+    venue: "Transportation"
+    url: "https://doi.org/10.1007/s11116-026-10774-2"
+
+  - id: ozbilen2026disparities
+    type: paper
+    status: published
+    label: "Understanding Disparities in Activity Participation in California: A Clustering Analysis Approach"
+    year: 2026
+    venue: "Transportation Research Record"
+    url: "https://doi.org/10.1177/03611981261459138"
+
+  - id: sohi2025eshopping
+    type: paper
+    status: published
+    label: "Examining Complex Impacts of E-shopping and Built Environment Factors on Shopping VMT"
+    year: 2025
+    venue: "Transportation Research Part D"
+    url: "https://doi.org/10.1016/j.trd.2024.104567"
 
   - id: hauslbauer2025telework
     type: paper
@@ -108,111 +201,113 @@ nodes:
     type: paper
     status: published
     label: "Trips to the Grocery Store and Online Grocery Shopping: Before vs. During COVID-19"
-    year: 2023
+    year: 2024
     venue: "Transportation Research Record"
     url: "https://doi.org/10.1177/03611981231172505"
 
-  # In preparation
-  - id: iogansen2025usedEV
-    type: paper
-    status: in-preparation
-    label: "Exploring Consumer Valuation of Vehicle Attributes and Battery Health Information in the Used Electric Vehicle Markets"
-    year: 2025
-    venue: ""
-    url: ""
-    draft: ""
-
-  - id: iogansen2025recycled
-    type: paper
-    status: in-preparation
-    label: "Evaluating Methodological Differences in Discrete Choice Experiments: The Impact of Information Treatments on Willingness-to-Pay Estimates for Recycled Plastic Products"
-    year: 2025
-    venue: ""
-    url: ""
-    draft: ""
-
-  # Under review
   - id: iogansen2024cardependence
     type: paper
     status: under-review
-    label: "Unveiling Mobility Patterns and Strategies to Alleviate Car Dependence: Lessons from LA"
-    year: 2024
-    venue: "Travel Behavior and Society"
+    label: "Unveiling Mobility Patterns and Strategies to Alleviate Car Dependence: Lessons from the Los Angeles Region"
+    year: 2026
+    venue: "Travel Behaviour and Society"
     url: ""
     draft: "assets/pdf/Iogansen_Draft_LA_Modality.pdf"
 
-  - id: loa2024pandemic
+  # ---------- Recycled plastic ----------
+  - id: iogansen2026recycledwtp
     type: paper
-    status: published
-    label: "Understanding Differences Between Pre- and Post-Pandemic Modality for Commuting Trips"
-    year: 2024
-    venue: "Transportation Research Part A"
+    status: in-preparation
+    label: "Consumer Willingness to Pay for Recycled Plastic Products: Evidence from a Discrete Choice Experiment on Shoes and Phone Cases"
+    year: 2026
+    venue: "Environmental Research Letters"
     url: ""
     draft: ""
 
-  - id: iogansen2026vehicletransaction
+  - id: gore2026productionenergy
     type: paper
-    status: under-review
-    label: "Household Vehicle Transactions During and After the Pandemic – A Panel Data Analysis"
+    status: in-preparation
+    label: "Valuing Production Energy in Recycled Plastic Products: Attribute-based versus Information-treatment Estimates of Willingness to Pay"
     year: 2026
-    venue: "Travel Behavior and Society"
+    venue: "Journal of Environmental Management"
     url: ""
-    draft: "assets/pdf/Iogansen_Draft_Vehicle_Transaction.pdf"
+    draft: ""
+
+  # ---------- LLM synthetic data ----------
+  - id: iogansen2026llmsynthetic
+    type: paper
+    status: in-preparation
+    label: "Can Large Language Models Replicate Consumer Preference Heterogeneity? Evidence from Synthetic Discrete Choice Data"
+    year: 2026
+    venue: ""
+    url: ""
+    draft: ""
 
 edges:
   - source: researcher
     target: ev-adoption
-
   - source: researcher
     target: ridehailing
-
   - source: researcher
     target: covid-travel
+  - source: researcher
+    target: recycled-plastic
+  - source: researcher
+    target: synthetic-data-ai
 
   - source: ev-adoption
     target: iogansen2026bev
-
   - source: ev-adoption
     target: iogansen2023afv
-
   - source: ev-adoption
-    target: iogansen2025usedEV
-
-  - source: researcher
-    target: recycled-plastic
-
-  - source: recycled-plastic
-    target: iogansen2025recycled
+    target: iogansen2026usedbev
+  - source: ev-adoption
+    target: hoda2026usedvehicle
+  - source: ev-adoption
+    target: tang2026evrange
+  - source: ev-adoption
+    target: iogansen2026tncev
+  - source: ev-adoption
+    target: giller2026cstp
 
   - source: ridehailing
-    target: compostella2025pooled
-
+    target: iogansen2026tncev
+  - source: ridehailing
+    target: giller2026cstp
+  - source: ridehailing
+    target: giller2026trpro
+  - source: ridehailing
+    target: giller2026interest
   - source: ridehailing
     target: loa2025ridehailing
-
+  - source: ridehailing
+    target: compostella2025pooled
   - source: ridehailing
     target: iogansen2024ridehailing
-
   - source: ridehailing
     target: iogansen2022evolution
-
   - source: ridehailing
     target: iogansen2021vmt
 
   - source: covid-travel
+    target: iogansen2026vehicletransaction
+  - source: covid-travel
+    target: ozbilen2026disparities
+  - source: covid-travel
+    target: sohi2025eshopping
+  - source: covid-travel
     target: hauslbauer2025telework
-
   - source: covid-travel
     target: iogansen2024work
-
   - source: covid-travel
     target: compostella2023grocery
-
   - source: covid-travel
     target: iogansen2024cardependence
 
-  - source: covid-travel
-    target: loa2024pandemic
+  - source: recycled-plastic
+    target: iogansen2026recycledwtp
+  - source: recycled-plastic
+    target: gore2026productionenergy
 
-  - source: covid-travel
-    target: iogansen2026vehicletransaction
+  - source: synthetic-data-ai
+    target: iogansen2026llmsynthetic
