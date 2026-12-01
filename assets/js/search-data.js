@@ -16,25 +16,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/about-me/research/";
           },
-        },{id: "nav-blog",
-          title: "Blog",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/about-me/blog/";
-          },
-        },{id: "post-how-i-built-this-website",
-        
-          title: "How I Built This Website",
-        
-        description: "A plain-language walkthrough of building an academic personal website with AI assistance — what we built, decisions made, and tools used.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/about-me/blog/2026/building-personal-website/";
-          
-        },
-      },{id: "books-the-godfather",
+        },{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
           section: "Books",handler: () => {
@@ -70,6 +52,11 @@ ninja.data = [{
           description: "Examining travel patterns, multimodality, and the broader mobility impacts of ride-hailing services.",
           section: "Projects",handler: () => {
               window.location.href = "/about-me/projects/ridehailing/";
+            },},{id: "projects-llm-synthetic-data-amp-ai-in-survey-research",
+          title: 'LLM Synthetic Data &amp;amp; AI in Survey Research',
+          description: "Testing whether LLM-generated synthetic data can serve as credible evidence for public decisions, and detecting bots and AI-generated responses in online surveys.",
+          section: "Projects",handler: () => {
+              window.location.href = "/about-me/projects/synthetic-data-ai/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
