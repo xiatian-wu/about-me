@@ -90,6 +90,11 @@
   <script>
     initTheme();
   </script>
+{% else %}
+  <script>
+    // theme.js is skipped when dark mode is off, but search and other scripts still call this
+    let determineComputedTheme = () => "light";
+  </script>
 {% endif %}
 
 {% if page.map %}

@@ -269,6 +269,8 @@ edges:
     target: iogansen2026tncev
   - source: ev-adoption
     target: giller2026cstp
+  - source: ev-adoption
+    target: giller2026trpro
 
   - source: ridehailing
     target: iogansen2026tncev
